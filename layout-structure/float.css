@@ -1,0 +1,21 @@
+/* CSS Float Example */
+.float-left {
+  float: left;
+  width: 100px;
+  height: 100px;
+  background: lightblue;
+  margin: 10px;
+}
+
+.float-right {
+  float: right;
+  width: 100px;
+  height: 100px;
+  background: lightgreen;
+  margin: 10px;
+}
+
+.content {
+  background: lightgray;
+  padding: 10px;
+}

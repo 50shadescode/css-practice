@@ -1,0 +1,6 @@
+.box {
+  background: rgb(75, 165, 104);          /* background to make padding visible */
+  border: 10px solid rgb(244, 69, 69);        /* border around content */
+  margin: 80px;                   /* external spacing (outside box) */
+  padding: 70px;                  /* internal spacing (inside box, around text) */
+}

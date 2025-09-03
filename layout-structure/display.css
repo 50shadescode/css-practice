@@ -1,0 +1,26 @@
+/* Block: takes full width, starts on new line */
+.block {
+  display: block;
+  background: lightblue;
+  border: 2px solid navy;
+}
+
+/* Inline: only takes space of text, doesn’t break line */
+.inline {
+  display: inline;
+  background: lightgreen;
+  border: 2px solid darkgreen;
+}
+
+/* Inline-block: like inline, but can set width/height */
+.inline-block {
+  display: inline-block;
+  width: 120px;
+  background: lightcoral;
+  border: 2px solid darkred;
+}
+
+/* None: element disappears completely */
+.hidden {
+  display: none;
+}

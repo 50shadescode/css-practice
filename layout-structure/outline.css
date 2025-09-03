@@ -1,0 +1,6 @@
+.outline {
+  border: 3px solid blue;        /* normal border */
+  outline: 2px dotted red;       /* outline sits OUTSIDE border */
+  outline-offset: 5px;           /* distance between border & outline */
+  padding: 20px;                 /* space inside border */
+}

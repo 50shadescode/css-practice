@@ -1,0 +1,63 @@
+/* Static: default, no positioning */
+.static {
+  position: static;
+  background: lightgray;
+  padding: 10px;
+  margin: 10px;
+}
+
+/* Relative: moves from its normal place */
+.relative {
+  position: relative;
+  left: 30px;
+  top: 10px;
+  background: lightblue;
+  padding: 10px;
+}
+
+/* Absolute: positioned relative to nearest positioned parent, else <body> */
+.absolute {
+  position: absolute;
+  top: 50px;
+  right: 20px;
+  background: lightgreen;
+  padding: 10px;
+}
+
+/* Fixed: always sticks to viewport */
+.fixed {
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  background: lightcoral;
+  padding: 10px;
+}
+
+/* Sticky: acts like relative, but becomes fixed when scrolling past */
+.sticky {
+  position: sticky;
+  top: 0;
+  background: gold;
+  padding: 10px;
+}
+
+/* Z-index example */
+.z1 {
+  position: absolute;
+  top: 200px;
+  left: 50px;
+  width: 100px;
+  height: 100px;
+  background: skyblue;
+  z-index: 1; /* below z2 */
+}
+
+.z2 {
+  position: absolute;
+  top: 230px;
+  left: 80px;
+  width: 100px;
+  height: 100px;
+  background: tomato;
+  z-index: 2; /* appears on top */
+}

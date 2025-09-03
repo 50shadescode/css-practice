@@ -1,0 +1,16 @@
+/* margin adds space outside the element, separating it from neighbors*/
+/* Style for all boxes */
+.box {
+  background: rgb(201, 151, 80);   /* Adds background color */
+  padding: 50px;           /* Space inside the box */
+  margin: 5px;            /* Space outside the box */
+  border: 7px solid rgb(21, 19, 20);  /* Border to visualize box edges */
+  border-radius: 20px;  /* Rounded corners */
+margin: 30px;  /* Space outside the box */
+}
+
+/* Try different margin experiments:
+   margin-top: 50px;
+   margin: 10px 20px; (vertical, horizontal)
+   margin: auto; (centering block elements) */
+/* Add a third box to see margin effects */

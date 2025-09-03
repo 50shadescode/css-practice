@@ -1,0 +1,14 @@
+/* CSS Alignment Example */
+.text-center {
+  text-align: center; /* Aligns inline content like text */
+  border: 10px solid black;
+  padding: 40px;
+  background-color: goldenrod;
+}
+
+.center-box {
+  width: 300px;
+  height: 100px;
+  margin: 0 auto; /* Centers block horizontally */
+  background: indianred;
+}

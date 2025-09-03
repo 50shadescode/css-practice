@@ -1,0 +1,24 @@
+/* Flexbox Intro Example */
+.flex-container {
+  display: flex; /* Activates flexbox */
+  border: 2px solid rgb(214, 88, 88);
+  height: 200px;
+  background-color: gold;
+
+  /* Try different options for layout */
+  justify-content: space-around; /* flex-start | flex-end | center | space-between */
+  align-items: center; /* flex-start | flex-end | center | stretch */
+}
+
+.flex-item {
+  width: 80px;
+  height: 100px;
+  background: rgb(203, 65, 67);
+  margin: 50px;
+  color: white;
+
+  /* Center text inside item */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

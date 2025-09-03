@@ -1,0 +1,12 @@
+.box-model {
+    width; 50px;    /*content width*/
+    height: 20px;   /*content height*/
+    background: grey; /*background color*/
+    border: 5px solid blue; /*border width and color*/
+    padding: 60px;  /*inner spacing*/
+    margin: 25px; /*outer spacing*/
+}
+/*
+Total element size = width + padding + border + margin
+= 200 + 20+20 + 5+5 + 15+15 = 280px wide
+*/
